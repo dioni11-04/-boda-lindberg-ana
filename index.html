@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boda Lindberg & Ana</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f8f4ef;
+color:#444;
+text-align:center;
+}
+
+.contenedor{
+max-width:700px;
+margin:auto;
+padding:30px;
+background:white;
+}
+
+h1{
+font-size:40px;
+color:#9b7b52;
+margin-bottom:5px;
+}
+
+h2{
+font-weight:normal;
+margin-top:0;
+}
+
+.card{
+background:#faf7f2;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,.08);
+}
+
+input,select{
+width:90%;
+padding:12px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+
+button{
+background:#9b7b52;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#7d6241;
+}
+
+.footer{
+margin-top:30px;
+font-size:14px;
+color:#777;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>❤</h1>
+
+<h2>Lindberg Sinclair <br>&<br> Ana Novoa</h2>
+
+<div class="card">
+
+<h3>Nos casamos</h3>
+
+<p><b>Fecha:</b><br>
+05 de Septiembre del 2026</p>
+
+<p><b>Hora de la ceremonia:</b><br>
+5:00 PM</p>
+
+<p><b>Lugar:</b><br>
+Hotel Best Western<br>
+9826 Midlothian Turnpike<br>
+North Chesterfield, Virginia</p>
+
+<p>🎹 Música de Piano</p>
+
+</div>
+
+<div class="card">
+
+<h3>Confirma tu asistencia</h3>
+
+<input type="text" placeholder="Nombre completo">
+
+<input type="number" placeholder="Cantidad de adultos">
+<input type="number" placeholder="Cantidad de niños">
+<select id="asistencia">
+<option value="Sí">Sí asistiré</option>
+<option value="No">No podré asistir</option>
+</select>
+
+<br><br>
+
+<button onclick="enviarWhatsApp()">
+Confirmar por WhatsApp
+</button>
+
+</div>
+
+<p>
+
+Para nosotros es fundamental compartir con ustedes la alegría de nuestro matrimonio,
+por eso nos gustaría que nos acompañen a celebrar este día tan importante y especial.
+
+</p>
+
+<div class="footer">
+
+Con mucho cariño ❤️<br>
+
+Lindberg Sinclair & Ana Novoa
+
+</div>
+
+</div>
+
+<script>
+
+function enviarWhatsApp(){
+
+let nombre=document.querySelector('input[type=text]').value;
+
+let adultos=document.querySelectorAll('input')[1].value;
+
+let ninos=document.querySelectorAll('input')[2].value;
+
+let asistencia=document.getElementById("asistencia").value;
+
+let mensaje=
+`Hola.
+
+Mi nombre es ${nombre}
+
+Asistencia: ${asistencia}
+
+Adultos: ${adultos}
+
+Niños: ${ninos}`;
+
+window.open("https://wa.me/18047591495?text="+encodeURIComponent(mensaje));
+
+}
+
+</script>
+
+</body>
+</html>
