@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lindberg Sinclair & Ana Novoa</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#faf8f5;
+color:#444;
+overflow-x:hidden;
+}
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1400&q=80");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+color:white;
+
+padding:20px;
+
+}
+
+.hero h3{
+
+font-weight:300;
+letter-spacing:8px;
+font-size:20px;
+
+}
+
+.hero h1{
+
+font-family:'Cormorant Garamond',serif;
+font-size:72px;
+margin:20px 0;
+
+}
+
+.hero p{
+
+font-size:22px;
+letter-spacing:3px;
+
+}
+
+.boton{
+
+display:inline-block;
+
+margin-top:40px;
+
+padding:16px 42px;
+
+background:white;
+
+color:#9b7b57;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.boton:hover{
+
+background:#d7b98a;
+
+color:white;
+
+}
+
+section{
+
+padding:90px 25px;
+max-width:950px;
+margin:auto;
+text-align:center;
+
+}
+
+.titulo{
+
+font-family:'Cormorant Garamond',serif;
+font-size:55px;
+color:#9b7b57;
+margin-bottom:25px;
+
+}
+
+.texto{
+
+font-size:18px;
+line-height:1.9;
+
+}
+
+.card{
+
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div>
+
+<h3>NOS CASAMOS</h3>
+
+<h1>
+Lindberg Sinclair
+<br>
+&
+<br>
+Ana Novoa
+</h1>
+
+<p>05 • Septiembre • 2026</p>
+
+<p style="margin-top:15px;">
+5:00 PM
+</p>
+
+<a href="#bienvenida" class="boton">
+Ver Invitación
+</a>
+
+</div>
+
+</section>
+<section id="bienvenida">
+
+<h2 class="titulo">Bienvenidos</h2>
+
+<div class="card">
+
+<p class="texto">
+
+Para nosotros es fundamental compartir con ustedes la alegría de nuestro matrimonio.
+
+Con mucho cariño queremos invitarlos a celebrar este día tan importante y especial.
+
+Su presencia hará que este momento sea aún más inolvidable.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+La Cuenta Regresiva
+</h2>
+
+<div id="contador">
+
+<div class="card">
+<h3 id="dias">00</h3>
+<p>Días</p>
+</div>
+
+<div class="card">
+<h3 id="horas">00</h3>
+<p>Horas</p>
+</div>
+
+<div class="card">
+<h3 id="minutos">00</h3>
+<p>Minutos</p>
+</div>
+
+<div class="card">
+<h3 id="segundos">00</h3>
+<p>Segundos</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+Detalles
+</h2>
+
+<div class="card">
+
+<h3>📅 Fecha</h3>
+
+<p>
+05 de Septiembre de 2026
+</p>
+
+<br>
+
+<h3>🕔 Hora</h3>
+
+<p>
+Ceremonia • 5:00 PM
+</p>
+
+<br>
+
+<h3>📍 Lugar</h3>
+
+<p>
+
+Hotel Best Western
+
+<br>
+
+9826 Midlothian Turnpike
+
+<br>
+
+North Chesterfield, VA
+
+</p>
+
+<br>
+
+<a class="boton"
+href="https://maps.google.com/?q=9826+Midlothian+Turnpike+North+Chesterfield+VA"
+target="_blank">
+
+Cómo llegar
+
+</a>
+
+</div>
+
+</section>
+<section>
+
+<h2 class="titulo">
+Programa del Día
+</h2>
+
+<div class="card">
+
+<div style="margin:25px 0;">
+<h3>💍 Ceremonia</h3>
+<p>5:00 PM</p>
+</div>
+
+<div style="margin:25px 0;">
+<h3>🥂 Cóctel</h3>
+<p>Compartiremos un momento especial con familiares y amigos.</p>
+</div>
+
+<div style="margin:25px 0;">
+<h3>🍽️ Recepción</h3>
+<p>Cena y celebración.</p>
+</div>
+
+<div style="margin:25px 0;">
+<h3>🎂 Corte del Pastel</h3>
+</div>
+
+<div style="margin:25px 0;">
+<h3>💃 Primer Baile</h3>
+</div>
+
+<div style="margin:25px 0;">
+<h3>🎉 Fiesta</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+Nuestra Galería
+</h2>
+
+<div class="card">
+
+<p class="texto">
+
+Aquí colocaremos las fotografías de ustedes.
+
+La foto principal será la que me enviaste de ambos abrazados y debajo podrán aparecer las demás fotos.
+
+</p>
+
+<div style="margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+
+<div style="height:250px;background:#ece6df;border-radius:15px;display:flex;align-items:center;justify-content:center;">
+📸 Foto 1
+</div>
+
+<div style="height:250px;background:#ece6df;border-radius:15px;display:flex;align-items:center;justify-content:center;">
+📸 Foto 2
+</div>
+
+<div style="height:250px;background:#ece6df;border-radius:15px;display:flex;align-items:center;justify-content:center;">
+📸 Foto 3
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section id="confirmacion">
+
+<h2 class="titulo">
+Confirma tu Asistencia
+</h2>
+
+<div class="card">
+
+<form id="rsvp">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre y apellido"
+required
+style="width:100%;padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:10px;">
+
+<select
+id="asistencia"
+style="width:100%;padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:10px;">
+
+<option>Sí asistiré</option>
+<option>No podré asistir</option>
+
+</select>
+
+<input
+type="number"
+id="adultos"
+placeholder="Cantidad de adultos"
+min="0"
+style="width:100%;padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:10px;">
+
+<input
+type="number"
+id="ninos"
+placeholder="Cantidad de niños"
+min="0"
+style="width:100%;padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:10px;">
+
+<button
+type="button"
+class="boton"
+onclick="enviarWhatsApp()">
+
+Confirmar por WhatsApp
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer style="padding:60px 20px;text-align:center;background:#f2ece4;">
+
+<h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;color:#9b7b57;">
+
+¡Los esperamos!
+
+</h2>
+
+<p style="margin-top:15px;font-size:18px;">
+
+Lindberg Sinclair & Ana Novoa
+
+</p>
+
+<p style="margin-top:10px;">
+
+05 de Septiembre de 2026
+
+</p>
+
+</footer>
+
+<script>
+
+function enviarWhatsApp(){
+
+let nombre=document.getElementById("nombre").value;
+
+let asistencia=document.getElementById("asistencia").value;
+
+let adultos=document.getElementById("adultos").value;
+
+let ninos=document.getElementById("ninos").value;
+
+let mensaje=
+
+"Hola, soy "+nombre+
+"%0A"+
+"Asistencia: "+asistencia+
+"%0A"+
+"Adultos: "+adultos+
+"%0A"+
+"Niños: "+ninos;
+
+window.open("https://wa.me/18047591495?text="+mensaje);
+
+}
+
+</script>
+<script>
+
+const fechaBoda = new Date("September 5, 2026 17:00:00").getTime();
+
+setInterval(function(){
+
+const ahora = new Date().getTime();
+
+const distancia = fechaBoda - ahora;
+
+const dias = Math.floor(distancia / (1000*60*60*24));
+
+const horas = Math.floor((distancia % (1000*60*60*24)) / (1000*60*60));
+
+const minutos = Math.floor((distancia % (1000*60*60)) / (1000*60));
+
+const segundos = Math.floor((distancia % (1000*60)) / 1000);
+
+document.getElementById("dias").innerHTML = dias;
+document.getElementById("horas").innerHTML = horas;
+document.getElementById("minutos").innerHTML = minutos;
+document.getElementById("segundos").innerHTML = segundos;
+
+},1000);
+
+</script>
+
+<style>
+
+.card{
+transition:.4s;
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+input,select{
+
+font-size:16px;
+
+}
+
+footer{
+
+color:#666;
+
+}
+
+.hero h1{
+
+text-shadow:2px 2px 10px rgba(0,0,0,.45);
+
+}
+
+.titulo{
+
+position:relative;
+
+display:inline-block;
+
+padding-bottom:15px;
+
+}
+
+.titulo::after{
+
+content:"";
+
+width:80px;
+
+height:2px;
+
+background:#c7a977;
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+bottom:0;
+
+}
+
+</style>
+<script>
+
+// Animación al hacer scroll
+const elementos = document.querySelectorAll("section");
+
+const mostrar = () => {
+
+    elementos.forEach((el) => {
+
+        const posicion = el.getBoundingClientRect().top;
+
+        if (posicion < window.innerHeight - 100) {
+
+            el.style.opacity = "1";
+            el.style.transform = "translateY(0px)";
+
+        }
+
+    });
+
+};
+
+elementos.forEach((el) => {
+
+    el.style.opacity = "0";
+    el.style.transform = "translateY(60px)";
+    el.style.transition = "all .8s ease";
+
+});
+
+window.addEventListener("scroll", mostrar);
+mostrar();
+
+</script>
+
+</body>
+</html>
